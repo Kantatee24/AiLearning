@@ -1,0 +1,6 @@
+{
+  "name": "บทเรียนออนไลน์ AI ในชีวิตประจำวัน (ปวช.1)",
+  "description": "บทเรียนออนไลน์ วิชา AI เรื่อง AI ในชีวิตประจำวัน สำหรับนักเรียน ปวช.1 พร้อมแบบทดสอบก่อน-หลังเรียน เนื้อหา สื่อวิดีโอ เกมโต้ตอบ และระบบลีดเดอร์บอร์ด",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
